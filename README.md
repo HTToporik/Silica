@@ -18,11 +18,10 @@
 - Organize tabs into workspaces. Keep them on the side or at the top, or choose **Drib** to hide the toolbar until you need it.
 - Split a window to keep a reference page next to your notes or a document.
 - Work on text files, spreadsheets, presentations and PDFs in tabs using the included LibreOffice components.
-- Personalize the start page with wallpapers, widgets and optional holiday decorations. Choose Liquid Glass, Acrylic, Mica or Mica Alt in **Settings → Appearance**.
-- Arrange extension icons in a horizontal strip next to the start page controls. Keep several extension menus open and drag their windows within the browser.
+- Personalize the start page with wallpapers, a calendar, a focus timer and other widgets. Adjust the blur and refraction of Liquid Glass, or turn it off.
 - Import bookmarks and history from Chrome, Edge, Brave or Firefox.
 - Save form details in a Windows-protected vault. Check for updates under **Settings → About Silica**.
-- Connect Silia to an OpenAI-compatible provider. Continue chats in a full tab, attach files and choose which widgets to share. Tab screenshots are opt-in for each request. Ordinary form fields and drafts can appear in screenshots. See [the 0.8.0 notes](0.8.0.md) for privacy details.
+- Connect Silia to an OpenAI-compatible provider. Share a web tab for one request and approve proposed clicks or text entry. Ordinary form fields and drafts can appear in screenshots. See [the 0.7.0 notes](0.7.0.md) for privacy details.
 
 ## Install
 
@@ -32,7 +31,7 @@
 
 For offline installation, download `SilicaSetup-<version>.exe` and its checksum from the [release history](https://github.com/HTToporik/Silica/releases). The offline installer includes the browser and document editors for that version.
 
-The app supports English and Russian. Use **Settings → General** to change languages. If the interface feels slow, try disabling material effects in **Settings → Appearance**.
+The app supports English and Russian. Use **Settings → General** to change languages. If the interface feels slow, try disabling Liquid Glass in **Settings → Appearance**.
 
 ## About this repository
 
