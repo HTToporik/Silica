@@ -8,7 +8,8 @@
 
 <p align="center">
   <a href="https://mysilica.vercel.app/">Try the interactive demo</a> ·
-  <a href="https://github.com/HTToporik/Silica/releases/latest">Download for Windows x64</a> ·
+  <a href="https://github.com/HTToporik/Silica/releases/latest/download/SilicaInstaller.exe">Download SilicaInstaller.exe</a> ·
+  <a href="https://github.com/HTToporik/Silica/releases/latest">Offline installer</a> ·
   <a href="https://github.com/HTToporik/Silica/issues">Report an issue</a>
 </p>
 
@@ -19,12 +20,16 @@
 - Work on text files, spreadsheets, presentations and PDFs in tabs using the included LibreOffice components.
 - Personalize the start page with wallpapers, a calendar, a focus timer and other widgets. Adjust the blur and refraction of Liquid Glass, or turn it off.
 - Import bookmarks and history from Chrome, Edge, Brave or Firefox.
+- Save form details in a Windows-protected vault. Check for updates under **Settings → About Silica**.
+- Connect Silia to an OpenAI-compatible provider. Share a web tab for one request and approve proposed clicks or text entry. Ordinary form fields and drafts can appear in screenshots. See [the 0.7.0 notes](0.7.0.md) for privacy details.
 
 ## Install
 
-1. Open [Releases](https://github.com/HTToporik/Silica/releases/latest) and download the `.exe` and its `.sha256` file. The installer contains the browser and document editors, so setup works offline.
-2. In PowerShell, run `Get-FileHash .\SilicaSetup-0.6.0.exe -Algorithm SHA256` in your download folder. Compare the result with the published checksum. The installer is unsigned, so Windows may show an unknown publisher warning.
-3. Close any running copy of Silica, then start the installer. Choose **Just me** or **Everyone**. Installing for everyone requires administrator approval. Allow about 2 GiB for the installed app and extra temporary space during setup.
+1. Download [SilicaInstaller.exe](https://github.com/HTToporik/Silica/releases/latest/download/SilicaInstaller.exe) and its [SHA-256 file](https://github.com/HTToporik/Silica/releases/latest/download/SilicaInstaller.exe.sha256). In PowerShell, run `Get-FileHash .\SilicaInstaller.exe -Algorithm SHA256` and compare the result with the checksum. The installer is unsigned, so Windows may show an unknown publisher warning.
+2. Save open documents and close Silica. Open the installer and choose the browser version. The latest stable release is selected by default. The list comes from GitHub and includes releases with a compatible Windows x64 archive. Back up important profile data before installing an older version.
+3. Choose **Just me** or **Everyone**, review the graphics settings, then select **Download and install**. Installing for everyone requires administrator approval. Setup downloads the selected `.tar.gz` package and checks its size, SHA-256 and file manifest. Allow about 2 GiB for the installed app plus temporary space.
+
+For offline installation, download `SilicaSetup-<version>.exe` and its checksum from the [release history](https://github.com/HTToporik/Silica/releases). The offline installer includes the browser and document editors for that version.
 
 The app supports English and Russian. Use **Settings → General** to change languages. If the interface feels slow, try disabling Liquid Glass in **Settings → Appearance**.
 
